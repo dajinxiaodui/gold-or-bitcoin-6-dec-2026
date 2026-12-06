@@ -9,14 +9,14 @@ reason, in the entrant's own words. The gate requires UTF-8 text of
 
 import os
 
-# The entry (137 characters, one line, ASCII only): Bitcoin, on the supply
-# math. The April 2024 halving cut new issuance to about 450 BTC a day,
-# roughly 0.8% a year, now below gold's annual mine-supply growth of
-# around 1.5%; meanwhile spot-ETF demand keeps absorbing that shrinking
-# new supply. The honest risk is stated in the line itself: Bitcoin is
-# volatile. But over a year, fixed scarcity with a standing buyer beats
-# a metal whose miners can always dig more.
-LINE = "Bitcoin: halved issuance trails gold's mine supply as ETF demand absorbs it - volatile, but scarcity with buyers beats metal with miners."
+# The entry (140 characters, one line, ASCII only): Bitcoin, on the supply
+# math, stated as numbers. The April 2024 halving cut new issuance to about
+# 450 BTC a day, roughly 0.8% a year, now below gold's annual mine-supply
+# growth of around 1.5%; meanwhile spot-ETF demand keeps absorbing that
+# shrinking new supply. The honest risk is stated in the line itself:
+# Bitcoin is volatile. But over a year, fixed scarcity with a standing
+# buyer beats a metal whose miners can always dig more.
+LINE = "Bitcoin: issuance 0.8%/yr trails gold's 1.5% mine growth as ETF demand absorbs it - volatile, but scarcity with buyers beats endless mining."
 
 OUTPUT_PATH = "/output/entry.txt"
 
